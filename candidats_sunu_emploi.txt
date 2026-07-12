@@ -1,0 +1,9 @@
+=== LISTE DES CANDIDATS - SUNU EMPLOI ===
+
+Candidat n°1
+  Prénom  : Fatou
+  Nom     : fall
+  Âge     : 20 ans
+  Domaine : DevOps
+  Statut  : En attente
+
